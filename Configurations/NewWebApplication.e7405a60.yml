@@ -1,0 +1,34 @@
+id: 8cfb7744-5291-4558-bdba-1140a0e3bce6
+type: web-application
+interactions:
+- targetId: b9e13c32-7fd8-49da-a242-ad30091ea2ea
+  type: gateway
+  level: container
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    01d32e16-68f5-4cc7-9073-3d66fa744809:
+      x: 435.5896302250804
+      y: 124.2154379596281
+- namespace: c4modeler
+  name: boundary
+  value:
+    x: 140
+    y: 375.5
+    width: 280
+    height: 751
+prefix: app
+author: CodeArchitects
+target: angular@19
+architecture: single-page-application
+strict: false
+name: NewWebApplication
+description: Description for NewWebApplication
+children:
+- id: 234bba19-5f6f-40a4-af15-ac41d9b28f5b
+  type: application
+- id: 1c4408f8-0686-491a-80c8-45805acac23a
+  type: domain
+- id: 2f1d9a55-36c6-4174-adb7-39a730b03ae4
+  type: scenario
